@@ -1,1 +1,1 @@
-HKEY_LOCAL_MACHINE
+print("Hello World!!")
